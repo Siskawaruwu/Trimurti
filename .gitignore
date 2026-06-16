@@ -1,0 +1,45 @@
+# dependencies
+node_modules/
+
+# database files (persisted via Railway Volume, not git)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+
+# archives
+*.zip
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# build output
+dist/
+build/
+
+# cache
+.cache/
+.next/
+.nuxt/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+
+# optional
+coverage/

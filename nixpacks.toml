@@ -1,0 +1,14 @@
+# Railway build configuration via Nixpacks
+# Ensures Bun runtime is used (required for bun:sqlite)
+
+[phases.setup]
+nixPkgs = ["...", "bun"]
+
+[phases.install]
+cmds = ["bun install"]
+
+[phases.build]
+cmds = ["bun run build"]
+
+[start]
+cmd = "bun run start"
